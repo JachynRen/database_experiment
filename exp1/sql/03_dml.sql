@@ -1,0 +1,12 @@
+USE exp1_bank;
+START TRANSACTION;
+INSERT INTO customer VALUES ('TestUser','Test Street','Test City');
+INSERT INTO account VALUES ('A-999','Downtown',1000);
+INSERT INTO depositor VALUES ('TestUser','A-999');
+UPDATE account SET balance=balance+200 WHERE account_number='A-999';
+SELECT 'DML after INSERT/UPDATE' AS stage,account_number,balance FROM account WHERE account_number='A-999';
+DELETE FROM depositor WHERE customer_name='TestUser' AND account_number='A-999';
+DELETE FROM account WHERE account_number='A-999';
+DELETE FROM customer WHERE customer_name='TestUser';
+SELECT 'DML remaining test rows' AS stage,COUNT(*) AS row_count FROM customer WHERE customer_name='TestUser';
+ROLLBACK;
