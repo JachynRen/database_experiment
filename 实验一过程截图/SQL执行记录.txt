@@ -1,0 +1,69 @@
+已将数据库上下文更改为 'DBH2_2025E8009064004_SQL1'。
+TABLE_NAME                                                                                                                       COLUMN_NAME                                                                                                                      DATA_TYPE                                                                                                                        IS_NULLABLE
+-------------------------------------------------------------------------------------------------------------------------------- -------------------------------------------------------------------------------------------------------------------------------- -------------------------------------------------------------------------------------------------------------------------------- -----------
+account                                                                                                                          account_number                                                                                                                   char                                                                                                                             NO         
+account                                                                                                                          branch_name                                                                                                                      nvarchar                                                                                                                         NO         
+account                                                                                                                          balance                                                                                                                          decimal                                                                                                                          NO         
+
+(3 行受影响)
+
+(1 行受影响)
+
+(1 行受影响)
+
+(1 行受影响)
+account_number branch_name                    balance       
+-------------- ------------------------------ --------------
+A-101          downtown                               550.00
+
+(1 行受影响)
+test_account_rows_after_delete
+------------------------------
+                             0
+
+(1 行受影响)
+branch_name                    average_balance                          account_count
+------------------------------ ---------------------------------------- -------------
+brighton                                                     825.000000             2
+downtown                                                     500.000000             1
+mianus                                                       700.000000             1
+perryridge                                                   400.000000             1
+redwood                                                      700.000000             1
+round hill                                                   350.000000             1
+
+(6 行受影响)
+customer_name                           
+----------------------------------------
+johnson                                 
+
+(1 行受影响)
+loan_number branch_name                    amount         customer_name                           
+----------- ------------------------------ -------------- ----------------------------------------
+L-11        round hill                             900.00 smith                                   
+L-14        downtown                              1500.00 johnson                                 
+L-15        perryridge                            1500.00 hayes                                   
+L-16        perryridge                            1300.00 adams                                   
+L-17        downtown                              1000.00 jones                                   
+L-17        downtown                              1000.00 williams                                
+L-23        redwood                               2000.00 smith                                   
+L-93        mianus                                 500.00 curry                                   
+
+(8 行受影响)
+customer_name                            account_number branch_name                    balance       
+---------------------------------------- -------------- ------------------------------ --------------
+hayes                                    A-102          perryridge                             400.00
+johnson                                  A-101          downtown                               500.00
+johnson                                  A-201          brighton                               900.00
+jones                                    A-217          brighton                               750.00
+lindsay                                  A-222          redwood                                700.00
+smith                                    A-215          mianus                                 700.00
+turner                                   A-305          round hill                             350.00
+
+(7 行受影响)
+
+(1 行受影响)
+audit_id    action_type loan_number changed_at             
+----------- ----------- ----------- -----------------------
+          2 INSERT      L-TEST      2026-12-06 19:26:28.590
+
+(1 行受影响)
