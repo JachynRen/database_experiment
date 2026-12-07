@@ -1,0 +1,87 @@
+﻿case_name
+---------
+A baseline function filter
+
+(1 行受影响)
+
+ SQL Server 执行时间:
+   CPU 时间 = 0 毫秒，占用时间 = 0 毫秒。
+SQL Server 分析和编译时间: 
+   CPU 时间 = 0 毫秒，占用时间 = 2 毫秒。
+branch_name|transaction_count|total_amount
+-----------|-----------------|------------
+brighton|1112|103030.47
+round hill|556|51717.27
+perryridge|556|51516.90
+mianus|556|51516.53
+redwood|556|51516.16
+downtown|556|51515.79
+
+(6 行受影响)
+表 'account'。扫描计数 0，逻辑读取 11676 次，物理读取 0 次，预读 0 次，lob 逻辑读取 0 次，lob 物理读取 0 次，lob 预读 0 次。
+表 'bank_transaction'。扫描计数 1，逻辑读取 508 次，物理读取 0 次，预读 0 次，lob 逻辑读取 0 次，lob 物理读取 0 次，lob 预读 0 次。
+
+ SQL Server 执行时间:
+   CPU 时间 = 62 毫秒，占用时间 = 76 毫秒。
+case_name
+---------
+B range predicate without date index
+
+(1 行受影响)
+
+ SQL Server 执行时间:
+   CPU 时间 = 0 毫秒，占用时间 = 0 毫秒。
+SQL Server 分析和编译时间: 
+   CPU 时间 = 4 毫秒，占用时间 = 4 毫秒。
+branch_name|transaction_count|total_amount
+-----------|-----------------|------------
+brighton|1112|103030.47
+round hill|556|51717.27
+perryridge|556|51516.90
+mianus|556|51516.53
+redwood|556|51516.16
+downtown|556|51515.79
+
+(6 行受影响)
+表 'account'。扫描计数 0，逻辑读取 21 次，物理读取 0 次，预读 0 次，lob 逻辑读取 0 次，lob 物理读取 0 次，lob 预读 0 次。
+表 'Worktable'。扫描计数 0，逻辑读取 0 次，物理读取 0 次，预读 0 次，lob 逻辑读取 0 次，lob 物理读取 0 次，lob 预读 0 次。
+表 'Workfile'。扫描计数 0，逻辑读取 0 次，物理读取 0 次，预读 0 次，lob 逻辑读取 0 次，lob 物理读取 0 次，lob 预读 0 次。
+表 'bank_transaction'。扫描计数 1，逻辑读取 508 次，物理读取 0 次，预读 0 次，lob 逻辑读取 0 次，lob 物理读取 0 次，lob 预读 0 次。
+
+ SQL Server 执行时间:
+   CPU 时间 = 31 毫秒，占用时间 = 26 毫秒。
+表 'bank_transaction'。扫描计数 1，逻辑读取 508 次，物理读取 0 次，预读 0 次，lob 逻辑读取 0 次，lob 物理读取 0 次，lob 预读 0 次。
+
+ SQL Server 执行时间:
+   CPU 时间 = 250 毫秒，占用时间 = 275 毫秒。
+case_name
+---------
+D range predicate with covering index
+
+(1 行受影响)
+
+ SQL Server 执行时间:
+   CPU 时间 = 0 毫秒，占用时间 = 0 毫秒。
+SQL Server 分析和编译时间: 
+   CPU 时间 = 0 毫秒，占用时间 = 3 毫秒。
+branch_name|transaction_count|total_amount
+-----------|-----------------|------------
+brighton|1112|103030.47
+round hill|556|51717.27
+perryridge|556|51516.90
+mianus|556|51516.53
+redwood|556|51516.16
+downtown|556|51515.79
+
+(6 行受影响)
+表 'account'。扫描计数 0，逻辑读取 21 次，物理读取 0 次，预读 0 次，lob 逻辑读取 0 次，lob 物理读取 0 次，lob 预读 0 次。
+表 'Worktable'。扫描计数 0，逻辑读取 0 次，物理读取 0 次，预读 0 次，lob 逻辑读取 0 次，lob 物理读取 0 次，lob 预读 0 次。
+表 'Workfile'。扫描计数 0，逻辑读取 0 次，物理读取 0 次，预读 0 次，lob 逻辑读取 0 次，lob 物理读取 0 次，lob 预读 0 次。
+表 'bank_transaction'。扫描计数 1，逻辑读取 22 次，物理读取 0 次，预读 0 次，lob 逻辑读取 0 次，lob 物理读取 0 次，lob 预读 0 次。
+
+ SQL Server 执行时间:
+   CPU 时间 = 16 毫秒，占用时间 = 2 毫秒。
+
+ SQL Server 执行时间:
+   CPU 时间 = 0 毫秒，占用时间 = 0 毫秒。
+
